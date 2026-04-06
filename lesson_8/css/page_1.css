@@ -1,0 +1,233 @@
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.wrapper {
+  position: relative;
+}
+
+html {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  color: #555;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+p {
+  line-height: 155%;
+}
+
+.container {
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.subtitle {
+  font-size: 16px;
+  margin-top: 12px;
+}
+
+h2 {
+  font-size: 48px;
+  color: #222222;
+}
+
+.main {
+  padding: 30px 0;
+}
+
+.header {
+  background: linear-gradient(97.26deg, #ed3cca 0.49%, #df34d2 14.88%, #d02bd9 29.27%, #bf22e1 43.14%, #ae1ae8 57.02%, #9a10f0 70.89%, #8306f7 84.76%, #7c1af8 99.15%), linear-gradient(rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.05));
+  padding: 12px 0;
+}
+.header__top {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 20px;
+}
+.header__top ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 10px;
+}
+.header__top a {
+  color: #dcdbdb;
+  -webkit-transition: 0.2s;
+  transition: 0.2s;
+}
+.header__top a:hover {
+  color: #ffffff;
+}
+.header__bottom form {
+  position: relative;
+}
+.header__bottom input {
+  display: block;
+  width: 100%;
+  height: 45px;
+  border-radius: 25px;
+  outline: none;
+  border: none;
+  background-color: #fff;
+  padding: 0 70px 0 25px;
+}
+.header__bottom button {
+  display: block;
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  -webkit-transform: translateY(-50%);
+          transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background-image: url("../../images/search.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.banner {
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.main__items {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 40px 20px;
+}
+.main__items .product-card {
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 175px;
+          flex: 0 0 175px;
+}
+.main__items .product-card__image {
+  display: block;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.main__items .product-card__price {
+  margin-top: 10px;
+  margin-bottom: 14px;
+  color: #f44;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.main__items .product-card__btn {
+  display: block;
+  border-radius: 6px;
+  overflow: hidden;
+  width: 100%;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  padding: 0 15px;
+  color: #ffffff;
+  background-color: #a73afd;
+  -webkit-transition: 0.1s;
+  transition: 0.1s;
+}
+.main__items .product-card__btn:hover {
+  background-color: #9734e4;
+}
+
+.footer {
+  padding: 30px 0;
+  background-color: rgba(211, 212, 221, 0.24);
+}
+.footer__inner {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.footer__list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 40px;
+}
+.footer__list a {
+  color: #222;
+}
+.footer__social {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 40px;
+}
+.footer__social a {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #292f37;
+  -webkit-transition: 0.2s;
+  transition: 0.2s;
+}
+.footer__social a:hover {
+  background-color: #42505e;
+}
+.footer__social a span {
+  display: block;
+  width: 24px;
+  height: 24px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: auto 14px;
+}
+.footer__social a .facebook {
+  background-image: url("../../images/facebook.svg");
+}
+.footer__social a .twitter {
+  background-image: url("../../images/twitter.svg");
+}
+.footer__social a .instagram {
+  background-image: url("../../images/instagram.svg");
+}

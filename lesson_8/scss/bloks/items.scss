@@ -1,0 +1,36 @@
+.main__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 20px;
+  .product-card {
+    flex: 0 0 175px;
+    &__image {
+      display: block;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    &__price {
+      margin-top: 10px;
+      margin-bottom: 14px;
+      color: #f44;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+    &__btn {
+      display: block;
+      border-radius: 6px;
+      overflow: hidden;
+      width: 100%;
+      height: 40px;
+      line-height: 40px;
+      text-align: center;
+      padding: 0 15px;
+      color: #ffffff;
+      background-color: #a73afd;
+      transition: .1s;
+      &:hover {
+        background-color: #9734e4;
+      }
+    }
+  }
+}
